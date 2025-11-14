@@ -2,7 +2,7 @@
 
 ### 📋 Aims of App
 
-- Users are add, edit and delete medicines to the tracker
+- Users can add, edit and delete medicines to the tracker
 - Users can set the tracker for different medicines to a customisable time frame 
 - Users can see a switch in the cadence if a time frame is missed
 
